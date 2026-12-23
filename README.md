@@ -2,7 +2,10 @@
 
 Проектная работа 3: макет и адаптивная вёрстка.
 
-**Ссылка на проект:** https://github.com/eketrin006-bit/russian-travel.git
+**Ссылка на репозиторий:** https://github.com/eketrin006-bit/russian-travel.git
+**Ссылка на проект:** https://eketrin006-bit.github.io/russian-travel/
+
+
 
 ## Что сделано
 - адаптивная вёрстка под ширины от 320 до 1280 px и больше;
